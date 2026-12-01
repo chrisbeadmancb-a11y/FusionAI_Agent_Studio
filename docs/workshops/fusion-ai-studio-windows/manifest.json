@@ -1,0 +1,12 @@
+{
+  "workshoptitle": "Get Building Labs",
+  "tutorials": [
+    {
+      "title": "Set up VS Code for Oracle Fusion AI Agent Studio",
+      "filename": "introduction/introduction.md"
+    }
+  ],
+  "include": {
+    "setup_prompt": "fusion-ai-studio-setup-prompt.txt"
+  }
+}

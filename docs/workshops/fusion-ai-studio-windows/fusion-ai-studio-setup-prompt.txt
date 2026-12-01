@@ -1,0 +1,57 @@
+Set up this Windows laptop for the Oracle Fusion AI Agent Studio workshop.
+Carry out the local installation and tell me how to verify it in VS Code.
+If this session cannot run commands on my Windows laptop, stop and help
+me open a local Windows Codex session.
+
+Use Oracle's release-26D repository and read its installation guide first.
+https://github.com/oracle/fusion-ai-studio
+https://github.com/oracle/fusion-ai-studio/blob/release-26D/how-to/install-and-use-fusion-ai-studio-CLI_vscode-codex.md
+
+This lab ends before Configure Authentication. Skip Fusion sign-in,
+environment connections and server tests. Never request a Fusion URL,
+password or token, or read, create or change an env.properties file.
+
+Ask before installing software, using administrator privileges or changing
+files outside the workshop folder. Group the proposed installations into
+one request where possible. Let me handle any Windows or VS Code dialogs.
+
+1. Check this PC. Use the current Windows user and local VS Code profile.
+   Check node --version and npm.cmd --version, and detect VS Code and its
+   installed extensions. If Node.js or npm is missing, point me to the
+   preceding Windows Node.js lab. Reuse working installations.
+
+2. Install VS Code if missing. Use Microsoft's stable Windows User Setup
+   for this PC's architecture from https://code.visualstudio.com/download.
+   If this session cannot find the code command, use the installed
+   bin\code.cmd or ask me to reopen the terminal.
+
+3. Prepare the workspace inside my selected Get Building folder. Clone
+   the release-26D branch of oracle/fusion-ai-studio, or download and
+   extract that branch's ZIP if Git is unavailable. Use the repository root
+   as the workspace. Reuse an existing copy if its source and release match.
+   Keep existing files in place. Use a new folder if a checkout conflicts.
+   Keep Oracle's directory structure, including .agents/skills and aiapps.
+   Check for aistudio/SKILL.md under .agents/skills, the CLI scripts and
+   sample files under aiapps. Use the skills and samples in place.
+
+4. Install the three local VS Code extensions. Extract Oracle's
+   extensions/aistudio-extension.zip into a fresh folder if needed.
+   Identify the Fusion AI Studio extension in the supplied VSIX and use
+   code --install-extension with the quoted path to that VSIX.
+   For Codex, use code --install-extension openai.chatgpt. Check whether
+   it also installed Codex Audio. If Audio is missing, install it with
+   code --install-extension openai.codex-audio. Skip matching installs
+   and flag any version conflict before replacing an existing extension.
+
+5. Verify the setup locally. Run code --version and
+   code --list-extensions --show-versions. Match the Oracle extension ID
+   to its VSIX manifest and check both OpenAI IDs. Give me the full
+   workspace path and open it in VS Code. Ask me to run node --version
+   and npm --version in a fresh integrated Command Prompt. Have me check
+   the Command Palette for Fusion AI Studio commands and press Esc.
+   Wait for my results before marking these checks as passed.
+
+Finish with the workspace path, installed or reused versions, the files
+extracted, locations of skills and samples, approvals and check results.
+For a blocked step, give the exact error and the next action I can take.
+Record Fusion authentication as deferred to its own lab.
