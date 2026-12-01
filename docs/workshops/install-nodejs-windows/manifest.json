@@ -1,0 +1,9 @@
+{
+  "workshoptitle": "Get Building Labs",
+  "tutorials": [
+    {
+      "title": "Install Node.js on Windows",
+      "filename": "introduction/introduction.md"
+    }
+  ]
+}

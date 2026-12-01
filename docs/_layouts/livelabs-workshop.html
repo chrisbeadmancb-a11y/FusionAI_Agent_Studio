@@ -6,16 +6,17 @@
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; frame-src https://www.youtube.com https://www.youtube-nocookie.com; object-src 'none'; base-uri 'self'; form-action 'none'">
-    <meta name="description" content="Oracle LiveLabs gives you access to Oracle's products to run a wide variety of labs and workshops; allowing you to experience our best technology, live!">
-    <title>Explore a Workflow Agent in AI Agent Studio | Oracle LiveLabs</title>
+    <meta name="description" content="{{ page.summary | default: page.title | escape }}">
+    <title>{{ page.title | escape }} | Oracle LiveLabs</title>
 
-    <script defer src="reader/js/jquery-3.7.1.min.js"></script>
-    <script defer src="reader/js/showdown.min.js"></script>
-    <script defer src="reader/js/highlight.min.js"></script>
-    <script defer src="reader/js/main.js"></script>
+    {% assign reader_path = page.reader_path | default: 'reader' | escape %}
+    <script defer src="{{ reader_path }}/js/jquery-3.7.1.min.js"></script>
+    <script defer src="{{ reader_path }}/js/showdown.min.js"></script>
+    <script defer src="{{ reader_path }}/js/highlight.min.js"></script>
+    <script defer src="{{ reader_path }}/js/main.js"></script>
 
-    <link rel="stylesheet" href="reader/css/style.min.css" />
-    <link rel="shortcut icon" href="reader/img/favicon.ico" />
+    <link rel="stylesheet" href="{{ reader_path }}/css/style.min.css" />
+    <link rel="shortcut icon" href="{{ reader_path }}/img/favicon.ico" />
     
 </head>
 

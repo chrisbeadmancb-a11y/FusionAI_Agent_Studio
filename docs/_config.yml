@@ -1,4 +1,4 @@
-title: Lab guides
+title: Get Building Labs
 markdown: kramdown
 kramdown:
   input: GFM
@@ -6,6 +6,8 @@ collections:
   labs:
     output: true
     permalink: /labs/:name.html
+exclude:
+  - _labs/lab-notes.md
 defaults:
   - scope:
       path: ""
