@@ -1,0 +1,9 @@
+{
+  "workshoptitle": "Get Building Labs",
+  "tutorials": [
+    {
+      "title": "Connect VS Code to Oracle Fusion AI Agent Studio",
+      "filename": "introduction/introduction.md"
+    }
+  ]
+}
